@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Počasí – ochrana soukromí</title>
+<style>
+  body { font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background:#1d2733; color:#e8edf2; margin:0; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; } h2 { font-size: 18px; margin: 28px 0 6px; }
+  p, li { color:#cfd8e1; } a { color:#8fc3ff; } small { color:#93a1b0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Počasí – ochrana soukromí</h1>
+<small>Platné od 22. 12. 2026 · English summary at the bottom</small>
+
+<h2>Stručně</h2>
+<p>Aplikace Počasí nemá účty, reklamy ani analytiku. O tobě nic neshromažďuje, neprodává a nesleduje.</p>
+
+<h2>Poloha</h2>
+<p>Pokud povolíš polohu, aplikace ji použije jen k tomu, aby ukázala předpověď a radar pro místo, kde jsi. Souřadnice se pošlou zdrojům dat (níže) jako součást dotazu na předpověď a nikde je neukládáme. Bez povolení polohy můžeš místo vyhledat ručně.</p>
+<p>Když poloha není povolená, webová verze může odhadnout přibližné město podle IP adresy (služba ipwho.is).</p>
+
+<h2>Co zůstává v zařízení</h2>
+<p>Naposledy zvolené místo a poslední stažená předpověď se ukládají jen v tvém zařízení, aby se aplikace spustila rychle. Smazáním aplikace zmizí.</p>
+
+<h2>Zdroje dat</h2>
+<p>Aplikace se kvůli předpovědi obrací na tyto služby; každá z nich vidí jen dotaz (souřadnice místa) a technické údaje spojení, jako je IP adresa:</p>
+<ul>
+  <li>Open-Meteo.com – předpověď, ovzduší, pyly, hledání míst</li>
+  <li>ČHMÚ (opendata.chmi.cz) – radar a měření v Česku</li>
+  <li>RainViewer – radar srážek v Evropě</li>
+  <li>EUMETSAT – oblačnost ze satelitu</li>
+  <li>GeoSphere Austria – měření stanic</li>
+  <li>Esri – podkladová mapa</li>
+  <li>OpenStreetMap Nominatim – název místa</li>
+  <li>Google Apps Script – vlastní oprava předpovědi podle měření (dostává jen souřadnice místa)</li>
+</ul>
+
+<h2>Děti</h2>
+<p>Aplikace je vhodná pro všechny věkové skupiny a nesbírá žádné osobní údaje.</p>
+
+<h2>Kontakt</h2>
+<p>Dotazy přes <a href="https://github.com/frantisekdoseda/pocasi/issues">stránku projektu na GitHubu</a>.</p>
+
+<h2>English summary</h2>
+<p>Počasí has no accounts, ads or analytics and does not collect, sell or track personal data. Your location, if permitted, is used only to request the forecast for that place from the data providers listed above and is not stored. The last place and forecast are cached on your device only.</p>
+</main>
+</body>
+</html>
